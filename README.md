@@ -25,6 +25,18 @@ An adaptation of the Linux `xpad` driver. Works with or without NUSB.
 * Download: [XGP98.INF](https://github.com/xx0x/win98-trinket-disk/raw/main/drivers/xbox-gamepad/XGP98.INF) and [XGP98.SYS](https://github.com/xx0x/win98-trinket-disk/raw/main/drivers/xbox-gamepad/XGP98.SYS) (keep both in one folder)
 * More info: [drivers/xbox-gamepad](drivers/xbox-gamepad/README.md)
 
+## Games & Patches
+
+### D3W98SE – Doom 3 on Windows 98 SE
+
+Lets Doom 3 and Resurrection of Evil (1.2 and later) start on Windows 98 SE
+without KernelEx: it supplies the one missing Windows 2000 function
+(`GlobalMemoryStatusEx`), keeps `.bak` copies and can revert. Tested with
+Doom 3 and RoE 1.3.1 on a Czech Windows 98 SE PC (Athlon XP, Radeon 9600).
+
+* Download: [D3W98SE.EXE](https://github.com/xx0x/win98-trinket-disk/raw/main/games-patches/doom3-win98se/D3W98SE.EXE) (copy it into the Doom 3 folder and run it)
+* More info: [games-patches/doom3-win98se](games-patches/doom3-win98se/README.md)
+
 ## AI and Transparency
 
 The contents of this repository were developed primarily using AI models
