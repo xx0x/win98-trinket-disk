@@ -139,6 +139,17 @@ Real hardware:
 * **Czech Windows 98 SE (4.10.2222A)** on the author's own PC: installed and
   working.
 
+## Troubleshooting
+
+* **All USB dead after turning USB 2.0 off in the BIOS:** no reaction when a
+  device is plugged in, no unknown devices, while Device Manager shows the
+  USB 1.1 controllers and root hubs working; reinstalling NUSB doesn't help.
+  Most likely the USB 2.0 controller, now hidden by the BIOS, still owns the
+  ports: NUSB's USB 2.0 driver handed them to it while it was enabled, and
+  that setting survives on the board's standby power. **Fix:** shut down and
+  unplug the PC from the mains for a few minutes. Seen on the author's PC
+  (VIA VT8237): USB worked again after this, no reinstall needed.
+
 ## Windows 98 in UTM – notes
 
 * **"Plug and Play BIOS" (code 24), no USB controllers at all:** SeaBIOS'
