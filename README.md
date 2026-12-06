@@ -31,11 +31,19 @@ An adaptation of the Linux `xpad` driver. Works with or without NUSB.
 
 Lets Doom 3 and Resurrection of Evil (1.2 and later) start on Windows 98 SE
 without KernelEx: it supplies the one missing Windows 2000 function
-(`GlobalMemoryStatusEx`), keeps `.bak` copies and can revert. Tested with
-Doom 3 and RoE 1.3.1 on a Czech Windows 98 SE PC (Athlon XP, Radeon 9600).
+(`GlobalMemoryStatusEx`).
 
 * Download: [D3W98SE.EXE](https://github.com/xx0x/win98-trinket-disk/raw/main/games-patches/doom3-win98se/D3W98SE.EXE) (copy it into the Doom 3 folder and run it)
 * More info: [games-patches/doom3-win98se](games-patches/doom3-win98se/README.md)
+
+### Tunneler Plus
+
+The classic two-player DOS tank game TUNNELER 2.0 (public domain), with two
+fixes: the blue player uses W A S D instead of W A X D, and the graphics
+display correctly under any code page (e.g. in Czech Windows 98).
+
+* Download: [TUNNELER.EXE](https://github.com/xx0x/win98-trinket-disk/raw/main/games-patches/tunneler-plus/TUNNELER.EXE)
+* More info: [games-patches/tunneler-plus](games-patches/tunneler-plus/README.md)
 
 ## AI and Transparency
 
